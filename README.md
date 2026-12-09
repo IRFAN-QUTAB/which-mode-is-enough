@@ -1,11 +1,6 @@
 # Realistic 15-minute accessibility: the minimum sufficient mode
 
-Code for a multilayer (walk, bike, public transport, car) accessibility model of **Barcelona** (main
-city) and **Paris** (test city). For each sidewalk node and the residents assigned to it, the model finds
-the *minimum sufficient mode*: the least car-intensive mode, in the order walk → bike → public
-transport → car, that reaches all 11 everyday services (Rhoads et al. 2023) within 15 minutes. It then measures how
-much five realistic constraints change the result: sidewalks, low-stress cycling (LTS ≤ 2),
-transit waiting, car congestion and parking, and terrain slope.
+A multilayer network model (walking, cycling, public transport and car) of 15-minute accessibility for Barcelona (main case) and Paris (second case). For each sidewalk node and its residents, the model finds the minimum sufficient mode: the least car-intensive mode, tested in the order walking → low-stress cycling → public transport → car, that reaches all 11 everyday services of Rhoads et al. (2023) within 15 minutes. A Shapley decomposition then measures how much five realistic constraints change the result: the sidewalk network, terrain slope, low-stress cycling, transit waiting, and car congestion with parking.
 
 Both cities run on the same code. Pick the city with `--city barcelona` (the default) or
 `--city paris`. All city-specific settings (analysis day, GTFS feeds, TomTom congestion, speed
