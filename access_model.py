@@ -25,7 +25,7 @@ Method
                - OSM pedestrian ways (footway, pedestrian street, living street, path, steps,
                  corridor, bridleway): always walkable.  They are pedestrian squares,
                  shared-surface streets, crossings, footbridges and stairs that the sidewalk data
-                 do not contain (an audit of 50 places, see sidewalk_audit.py, found 78 % of
+                 do not contain (an audit of 50 places, see sidewalk_audit.py, found 96 % of
                  the sidewalk-rule barriers to be such ways).  For the 65+ runs (flat speed
                  < 1.4 m/s) steps are not used.
                - OSM road edges where the sidewalk data have no coverage (no sidewalk edge
