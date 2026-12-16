@@ -1,5 +1,5 @@
 """
-config.py  -  city settings shared by all scripts (Barcelona = main city, Paris = test city)
+config.py  -  city settings shared by all scripts (Barcelona = main city, Paris = second city)
 ===========================================================================================
 
 Every script takes  --city barcelona  (default) or  --city paris.  Only the values below differ
