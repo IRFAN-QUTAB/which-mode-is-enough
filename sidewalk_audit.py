@@ -4,7 +4,7 @@ sidewalk_audit.py  -  step 12: Street View audit of the sidewalk rule
 
 Is the sidewalk penalty real (no usable sidewalk / crossing) or an artefact of missing sidewalk
 data?  The audit is drawn on the walking network "sidewalk layer only" (scenario sidewalk_only of
-access_model.py run --scenarios all): this audit showed that 78 % of the barriers are pedestrian
+access_model.py run --scenarios all): this audit showed that 96 % of the barriers are pedestrian
 squares, shared-surface streets, footbridges, crossings and stairs that exist but are missing in
 the sidewalk layer, which is why the main model adds the OSM pedestrian ways (see access_model.py).
 --base main audits the penalty that remains in the main model.
